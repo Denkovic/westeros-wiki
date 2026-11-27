@@ -3,8 +3,8 @@
 A Game of Thrones / A Song of Ice and Fire wiki built with **React 19**, **React Router**, **Vite** and **Tailwind CSS 4**.
 The character, house and book records come live from [An API of Ice and Fire](https://anapioficeandfire.com).
 
-**Live demo:** _add your deployed link here_  
-**Repository:** _add your repo link here_
+**Live demo:**   https://westeros-wiki.vercel.app/
+**Repository:**  https://github.com/Denkovic/westeros-wiki
 
 ## Run locally
 
