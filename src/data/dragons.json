@@ -1,0 +1,663 @@
+[
+  {
+    "id": "arrax",
+    "name": "Arrax",
+    "source": "https://awoiaf.westeros.org/index.php/Arrax",
+    "image": "/lore/arrax.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Prince_Lucerys_Velaryon_and_his_dragon_Arrax_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A young dragon, much smaller than Vhagar. Calendar artwork depicts pearly scales, a golden chest and yellow fire; the published narrative leaves the colours unspecified.",
+    "history": "Lucerys flew Arrax to Storm’s End to deliver his mother’s appeal to Borros Baratheon. The return flight took them into a storm above Shipbreaker Bay, where Aemond pursued them on Vhagar. The difference in age and size between the two dragons made the encounter disastrous for the younger pair.",
+    "fate": "Killed above Shipbreaker Bay in 129 AC.",
+    "riders": [
+      {
+        "name": "Prince Lucerys Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Lucerys_Velaryon",
+        "photo": "/lore/rider-lucerys-velaryon.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Lucerys_Velaryon_by_Jaenarra.png"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "balerion",
+    "name": "Balerion",
+    "source": "https://awoiaf.westeros.org/index.php/Balerion",
+    "image": "/lore/balerion.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Aegon_on_Balerion.jpg",
+    "era": "Conquest",
+    "appearance": "The Black Dread had black scales and wings of extraordinary span. His dark flame could melt stone, and his skull still dwarfed those of younger dragons long after his death.",
+    "history": "Balerion came from Valyria before the Doom. With Aegon he destroyed Harrenhal’s defences and helped establish the Iron Throne. He outlived the Conqueror, carried Maegor, and vanished with young Aerea before returning grievously wounded. Prince Viserys was his final rider, by which time the enormous dragon could manage only a short flight.",
+    "fate": "Died of old age in 94 AC.",
+    "riders": [
+      {
+        "name": "King Aegon I Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aegon_I_Targaryen",
+        "photo": "/media/characters/38.webp",
+        "id": "38"
+      },
+      {
+        "name": "King Maegor I Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Maegor_I_Targaryen",
+        "photo": "/media/characters/694.webp",
+        "id": "694"
+      },
+      {
+        "name": "Princess Aerea Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aerea_Targaryen",
+        "photo": "/lore/rider-aerea-targaryen.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Aerea_Targaryen_by_ildraws.jpg"
+      },
+      {
+        "name": "Prince Viserys Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Viserys_I_Targaryen",
+        "photo": "/media/characters/1076.webp",
+        "id": "1076"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "cannibal-dragon",
+    "name": "The Cannibal",
+    "source": "https://awoiaf.westeros.org/index.php/Cannibal_%28dragon%29",
+    "image": "/lore/cannibal-dragon.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Cannibal.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "Black scales and green eyes marked the largest of Dragonstone’s three wild dragons. Islanders named him for feeding on eggs, hatchlings and other dragons.",
+    "history": "Dragonstone’s people knew the Cannibal by his habits rather than through a bond with a royal child. He remained beyond the reach of the dragonseeds who sought mounts for Rhaenyra. His survival of the civil war did not turn him into a royal asset: he disappeared from the historical record.",
+    "fate": "Fate unknown after the Dance.",
+    "riders": [],
+    "riderNote": ""
+  },
+  {
+    "id": "caraxes",
+    "name": "Caraxes",
+    "source": "https://awoiaf.westeros.org/index.php/Caraxes",
+    "image": "/lore/caraxes.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Caraxes_at_Harrenhal_by_Gaga_Turmanishvili_(The_Rise_of_the_Dragon).jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "Red and lean, Caraxes was known as the Blood Wyrm. He was an experienced fighting dragon by the time Daemon took him to war.",
+    "history": "First ridden by Prince Aemon, Caraxes later accompanied Daemon on campaigns in the Stepstones. At Harrenhal the old dragon and his rider waited for Aemond. The final encounter above the Gods Eye brought down both Caraxes and the much larger Vhagar, ending two long histories in one battle.",
+    "fate": "Died on the shore of the Gods Eye in 130 AC.",
+    "riders": [
+      {
+        "name": "Prince Aemon Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aemon_Targaryen_(son_of_Jaehaerys_I)",
+        "photo": "/lore/rider-aemon-targaryen-son-of-jaehaerys-i.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Aemon_by_Udel_Art.jpg"
+      },
+      {
+        "name": "Prince Daemon Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Daemon_Targaryen",
+        "photo": "/media/characters/269.webp",
+        "id": "269"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "dreamfyre",
+    "name": "Dreamfyre",
+    "source": "https://awoiaf.westeros.org/index.php/Dreamfyre",
+    "image": "/lore/dreamfyre.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Kyidyl-Dreamfyre.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A slender pale-blue she-dragon with silver markings and a silver crest. She could already carry Rhaena when the princess was twelve.",
+    "history": "Dreamfyre travelled widely with Rhaena, daughter of Aenys I. A later generation knew her as the mount of Queen Helaena. During the attack on the Dragonpit she broke free of her restraints, but her attempt to rise through the dome brought the roof down on her and many of the people beneath it.",
+    "fate": "Died in the storming of the Dragonpit.",
+    "riders": [
+      {
+        "name": "Princess Rhaena Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Rhaena_Targaryen_(daughter_of_Aenys_I)",
+        "photo": "/lore/rider-rhaena-targaryen-daughter-of-aenys-i.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Rhaena_by_Hylora.jpg"
+      },
+      {
+        "name": "Queen Helaena Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Helaena_Targaryen",
+        "photo": "/media/characters/488.webp",
+        "id": "488"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "drogon",
+    "name": "Drogon",
+    "source": "https://awoiaf.westeros.org/index.php/Drogon",
+    "image": "/lore/drogon.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Drogon_a_hidden_agenda_by_christopherburdett.jpg",
+    "era": "Main novels",
+    "appearance": "The largest of Daenerys’s three hatchlings is black with scarlet markings, red eyes and wings accented in red. His fire is dark with flashes of red.",
+    "history": "Named for Khal Drogo, Drogon hatches in the funeral pyre that ends Daenerys’s life among Drogo’s khalasar. In Meereen he remains at large while his brothers are confined. His return during the fighting at Daznak’s Pit becomes Daenerys’s first flight on his back and takes her far from the city she rules.",
+    "fate": "Alive at the end of A Dance with Dragons.",
+    "riders": [
+      {
+        "name": "Queen Daenerys Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Daenerys_Targaryen",
+        "photo": "/media/characters/1303.webp",
+        "id": "1303"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "grey-ghost",
+    "name": "Grey Ghost",
+    "source": "https://awoiaf.westeros.org/index.php/Grey_Ghost",
+    "image": "/lore/grey-ghost.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Rudolf_Hima-Grey-Ghost.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "Pale grey-white scales helped this elusive dragon blend into sea mist. He fed on fish along Dragonstone’s coast and avoided people.",
+    "history": "Dragonseeds seeking mounts found Grey Ghost particularly hard to locate. His solitary habits also made it easy to misread the evidence when a dragon’s torn remains were found on the island. The attacker was Sunfyre, although suspicion initially fell on the Cannibal.",
+    "fate": "Killed by Sunfyre on Dragonstone.",
+    "riders": [],
+    "riderNote": ""
+  },
+  {
+    "id": "meleys",
+    "name": "Meleys",
+    "source": "https://awoiaf.westeros.org/index.php/Meleys",
+    "image": "/lore/meleys.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Meleys.png",
+    "era": "Dance of the Dragons",
+    "appearance": "Scarlet scales, pink wing membranes and copper-coloured horns gave Meleys her name, the Red Queen. In her youth her speed outmatched even celebrated royal mounts.",
+    "history": "Alyssa Targaryen rode Meleys before Rhaenys, the Queen Who Never Was, claimed her. At Rook’s Rest, Rhaenys answered a call for aid and encountered both Sunfyre and Vhagar. Meleys inflicted terrible injuries on Sunfyre, but the ambush cost the lives of dragon and rider.",
+    "fate": "Killed at Rook’s Rest in 129 AC.",
+    "riders": [
+      {
+        "name": "Princess Alyssa Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Alyssa_Targaryen",
+        "photo": "/media/characters/109.webp",
+        "id": "109"
+      },
+      {
+        "name": "Princess Rhaenys Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Rhaenys_Targaryen_(daughter_of_Aemon)",
+        "photo": "/lore/rider-rhaenys-targaryen-daughter-of-aemon.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Rhaenys_Targaryen_the_Queen_Who_Never_Was_by_Jota_Saraiva.jpg"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "meraxes",
+    "name": "Meraxes",
+    "source": "https://awoiaf.westeros.org/index.php/Meraxes",
+    "image": "/lore/meraxes.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Meraxes_by_Paparinka_Art.jpg",
+    "era": "Conquest",
+    "appearance": "A great pale dragon associated with silver scales and golden eyes in commissioned artwork. Her immense skull later served as a reminder that even a conqueror’s dragon could be brought down.",
+    "history": "Rhaenys rode Meraxes beside her siblings in the Conquest. The dragon’s size proved no guarantee of safety in Dorne. At the Hellholt a scorpion bolt struck her eye, bringing her down on the castle. Her skull was eventually sent to King’s Landing during negotiations with Aegon.",
+    "fate": "Killed at the Hellholt in 10 AC.",
+    "riders": [
+      {
+        "name": "Queen Rhaenys Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Rhaenys_Targaryen",
+        "photo": "/lore/rider-rhaenys-targaryen.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Rhaenys.jpg"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "moondancer",
+    "name": "Moondancer",
+    "source": "https://awoiaf.westeros.org/index.php/Moondancer",
+    "image": "/lore/moondancer.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Lady_Baela_and_her_dragon_Moondancer_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "Slim and pale green, with pearl-coloured horns and crest, Moondancer was light enough to be exceptionally quick on the ground as well as in flight.",
+    "history": "Baela was only recently able to ride Moondancer when Dragonstone fell into danger. She rose to meet Sunfyre above the island, setting the smaller dragon’s agility against the larger animal’s strength. Their struggle continued on the ground, where Sunfyre prevailed; Baela survived.",
+    "fate": "Killed fighting Sunfyre at Dragonstone.",
+    "riders": [
+      {
+        "name": "Lady Baela Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Baela_Targaryen",
+        "photo": "/media/characters/154.webp",
+        "id": "154"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "morghul",
+    "name": "Morghul",
+    "source": "https://awoiaf.westeros.org/index.php/Morghul",
+    "image": "/lore/morghul.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:The_unridden_dragons_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A young dragon kept in the Dragonpit. An illustration in The Rise of the Dragon depicts him as black; the historical text does not specify his colouring.",
+    "history": "Morghul was bound to Princess Jaehaera, who escaped King’s Landing when Rhaenyra took the city. The dragon stayed in the pit. During the uprising a man remembered as the Burning Knight attacked him. No flight by Jaehaera on Morghul is recorded.",
+    "fate": "Killed during the storming of the Dragonpit.",
+    "riders": [],
+    "bonded": [
+      {
+        "name": "Princess Jaehaera Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Jaehaera_Targaryen",
+        "photo": "/media/characters/1527.webp",
+        "id": "1527"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "morning",
+    "name": "Morning",
+    "source": "https://awoiaf.westeros.org/index.php/Morning",
+    "image": "/lore/morning.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Ertac_Altinoz-Morning01.jpg",
+    "era": "After the Dance",
+    "appearance": "A small pink she-dragon with black horns and crest. As a hatchling Morning was small enough to curl about Rhaena’s shoulders.",
+    "history": "Morning hatched in the Vale during the civil war. To Rhaena, daughter of Daemon, the hatchling offered a future after so many dragons had died. She brought Morning to King’s Landing and eventually rode her over the capital. Her brother Aegon III responded to the sight quite differently from the delighted crowds.",
+    "fate": "Survived the Dance; the circumstances of her death are unknown.",
+    "riders": [
+      {
+        "name": "Lady Rhaena Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Rhaena_Targaryen_(daughter_of_Daemon)",
+        "photo": "/lore/rider-rhaena-targaryen-daughter-of-daemon.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Rhaena_Targaryen_(daughter_of_Daemon)_by_Naomimakesart.png"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "quicksilver",
+    "name": "Quicksilver",
+    "source": "https://awoiaf.westeros.org/index.php/Quicksilver",
+    "image": "/lore/quicksilver.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Quicksilver_by_Lucas_Graciano_(The_Rise_of_the_Dragon).jpg",
+    "era": "Before the Dance",
+    "appearance": "A much smaller dragon than Balerion, capable of breathing pale fire. Silver scales are an artistic interpretation; the text is clear about the colour of her flames.",
+    "history": "Quicksilver bonded with the infant Aenys, whose health improved after their association began. After Aenys’s death, his son Aegon claimed her in his bid to recover the throne from Maegor. Their meeting with Balerion above the Gods Eye was a contest between dragons of profoundly unequal size.",
+    "fate": "Killed by Balerion in 43 AC.",
+    "riders": [
+      {
+        "name": "King Aenys I Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aenys_I_Targaryen",
+        "photo": "/media/characters/57.webp",
+        "id": "57"
+      },
+      {
+        "name": "Prince Aegon Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aegon_Targaryen_(son_of_Aenys_I)",
+        "photo": "/lore/rider-aegon-targaryen-son-of-aenys-i.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Aegon_the_Uncrowned_and_Rhaena_by_Lopata_Four.jpg"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "rhaegal",
+    "name": "Rhaegal",
+    "source": "https://awoiaf.westeros.org/index.php/Rhaegal",
+    "image": "/lore/rhaegal.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Rhaegal_a_hidden_agenda_by_christopherburdett.jpg",
+    "era": "Main novels",
+    "appearance": "Green scales with bronze colouring distinguish Rhaegal from his brothers. As he grows, the little animal Daenerys once handled becomes powerful enough to threaten a city.",
+    "history": "Daenerys named him for her brother Rhaegar. In Meereen she confined Rhaegal and Viserion after fears about the dragons’ feeding. Quentyn Martell’s attempt to approach them ended disastrously. Rhaegal escaped and found a place among the city’s pyramids. His television rider belongs to a separate continuity.",
+    "fate": "Alive and unclaimed in the published novels.",
+    "riders": [],
+    "riderNote": "No rider in the published novels. In Game of Thrones, Jon Snow rides Rhaegal."
+  },
+  {
+    "id": "seasmoke",
+    "name": "Seasmoke",
+    "source": "https://awoiaf.westeros.org/index.php/Seasmoke",
+    "image": "/lore/seasmoke.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Seasmoke_by_TheMarkyGallery_.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A pale silver-grey dragon. His colouring and name suit his association with Driftmark and the Velaryons, whose power rested on the sea.",
+    "history": "Laenor rode Seasmoke before Addam claimed him during the search for new dragonriders. When suspicion fell on the dragonseeds, Addam fled on his mount. He later returned to fight for Rhaenyra at Second Tumbleton, where a battle among dragons devastated both sides.",
+    "fate": "Died at Second Tumbleton in 130 AC.",
+    "riders": [
+      {
+        "name": "Ser Laenor Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Laenor_Velaryon",
+        "photo": "/lore/rider-laenor-velaryon.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Laenor_Velaryon_by_riotarttherite.png"
+      },
+      {
+        "name": "Addam Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Addam_Velaryon",
+        "photo": "/media/characters/33.webp",
+        "id": "33"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "sheepstealer",
+    "name": "Sheepstealer",
+    "source": "https://awoiaf.westeros.org/index.php/Sheepstealer",
+    "image": "/lore/sheepstealer.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Nettles_and_her_dragon_Sheepstealer_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A lean, mud-brown wild dragon. His habit of stealing sheep earned him a reputation among shepherds long before anyone succeeded in riding him.",
+    "history": "Many candidates failed to claim Sheepstealer. Nettles approached him repeatedly with freshly slaughtered sheep until he accepted her. Together they joined Rhaenyra’s forces and later flew with Daemon in search of Vhagar. Their departure from the war leads to reports from the mountains of the Vale rather than a confirmed death.",
+    "fate": "Last reported in the Mountains of the Moon.",
+    "riders": [],
+    "riderNote": ""
+  },
+  {
+    "id": "shrykos",
+    "name": "Shrykos",
+    "source": "https://awoiaf.westeros.org/index.php/Shrykos",
+    "image": "/lore/shrykos.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:The_unridden_dragons_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A young she-dragon. Published prose leaves her colours open; an illustrated history gives her a coppery appearance.",
+    "history": "Shrykos was linked to Prince Jaehaerys, son of Aegon II and Helaena. He did not live to ride her. Still chained in the Dragonpit when the crowd attacked, she was killed by the man remembered as Hobb the Hewer. Her story distinguishes an early bond from a recorded flight.",
+    "fate": "Killed during the storming of the Dragonpit.",
+    "riders": [],
+    "bonded": [
+      {
+        "name": "Prince Jaehaerys Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Jaehaerys_Targaryen_(son_of_Aegon_II)",
+        "photo": "/lore/rider-jaehaerys-targaryen-son-of-aegon-ii.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Prince_Jaehaerys_Targaryen_by_riotarttherite.jpg"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "silverwing",
+    "name": "Silverwing",
+    "source": "https://awoiaf.westeros.org/index.php/Silverwing",
+    "image": "/lore/silverwing.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Queen_Alysanne_by_Trishkell.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A silvery she-dragon, unusually approachable by the standards of the Dragonmont. She often rested alongside Vermithor.",
+    "history": "Queen Alysanne travelled the realm on Silverwing. At the Wall the dragon repeatedly refused to fly farther north despite her rider’s attempts. Decades later Ulf White claimed her during the Dance. Silverwing survived the destruction at Tumbleton and eventually made a lair on Red Lake.",
+    "fate": "Survived the Dance; her eventual death is unrecorded.",
+    "riders": [
+      {
+        "name": "Queen Alysanne Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Alysanne_Targaryen",
+        "photo": "/media/characters/105.webp",
+        "id": "105"
+      },
+      {
+        "name": "Ulf the White",
+        "url": "https://awoiaf.westeros.org/index.php/Ulf_the_White",
+        "photo": "/lore/rider-ulf-the-white.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Ulf_White_2_by_Worshipanimation.png"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "stormcloud",
+    "name": "Stormcloud",
+    "source": "https://awoiaf.westeros.org/index.php/Stormcloud",
+    "image": "/lore/stormcloud.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Stormcloud_Aegon.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A young dragon still small enough that his first recorded flight with a rider was remarkable. Later artwork depicts turquoise scales with black horns and claws.",
+    "history": "When the ship carrying Aegon the Younger and his brother Viserys was attacked in the Gullet, Aegon escaped on Stormcloud. The flight brought the prince to Dragonstone and the defenders their warning. Wounded on the journey, Stormcloud had strength for this one rescue but did not recover.",
+    "fate": "Died on Dragonstone after the escape from the Gullet.",
+    "riders": [
+      {
+        "name": "Prince Aegon \"the Younger\" Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aegon_III_Targaryen",
+        "photo": "/media/characters/40.webp",
+        "id": "40"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "sunfyre",
+    "name": "Sunfyre",
+    "source": "https://awoiaf.westeros.org/index.php/Sunfyre",
+    "image": "/lore/sunfyre.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Ertac_Altinoz-Sunfyre.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "Gold scales gleamed in sunlight, and pale pink membranes stretched between the wing bones. Aegon II chose a golden dragon for his personal banner in his mount’s honour.",
+    "history": "Sunfyre was badly wounded at Rook’s Rest. His slow recovery and later return to Dragonstone shaped Aegon’s fortunes. Encounters with Grey Ghost and Moondancer left further injuries. The dragon’s last months stand in stark contrast to the splendid animal described at the start of the war.",
+    "fate": "Died of his wounds at Dragonstone in 130 AC.",
+    "riders": [
+      {
+        "name": "King Aegon II Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aegon_II_Targaryen",
+        "photo": "/media/characters/39.webp",
+        "id": "39"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "syrax",
+    "name": "Syrax",
+    "source": "https://awoiaf.westeros.org/index.php/Syrax",
+    "image": "/lore/syrax.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Rhaenyra_and_Syrax_by_Nutchapol_Thitinunthakorn_(The_Rise_of_the_Dragon).jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A large yellow she-dragon, accustomed to regular feeding and long periods in chains. She had grown formidable without the combat experience of Caraxes.",
+    "history": "Rhaenyra rode Syrax from childhood and named her for a Valyrian goddess. During the uprising in King’s Landing, Joffrey Velaryon tried to fly her to the Dragonpit and fell. The chroniclers disagree on the exact circumstances of Syrax’s own death amid the fighting that followed.",
+    "fate": "Killed in King’s Landing during the Dragonpit uprising.",
+    "riders": [
+      {
+        "name": "Queen Rhaenyra Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Rhaenyra_Targaryen",
+        "photo": "/media/characters/874.webp",
+        "id": "874"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "terrax",
+    "name": "Terrax",
+    "source": "https://awoiaf.westeros.org/index.php/Terrax",
+    "image": "/lore/terrax.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Jaenara_Belaerys_and_her_dragon_Terrax_by_Jota_Saraiva.jpg",
+    "era": "Ancient world",
+    "appearance": "The surviving account names the dragon but gives no secure colour, size or markings. The illustration is an artist’s interpretation of the expedition.",
+    "history": "Jaenara Belaerys flew Terrax south over Sothoryos. From the air she encountered far more land than the maps of the northern shores suggested. This is a dragon remembered for exploration: the extent of a continent, rather than a royal succession or a battle, is the point of the surviving account.",
+    "fate": "Final fate unrecorded.",
+    "riders": [
+      {
+        "name": "Jaenara Belaerys",
+        "url": "https://awoiaf.westeros.org/index.php/Jaenara_Belaerys",
+        "photo": "/lore/rider-jaenara-belaerys.webp",
+        "credit": "https://awoiaf.westeros.org/index.php/File:Jaenara_Belaerys_and_Terrax_by_coldraindropsss.jpg"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "tessarion",
+    "name": "Tessarion",
+    "source": "https://awoiaf.westeros.org/index.php/Tessarion",
+    "image": "/lore/tessarion.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Kyidyl-tessarion.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "The Blue Queen had cobalt wings and blue flame, with copper on the belly, crest and claws. She was smaller than the oldest war dragons.",
+    "history": "Daeron’s intervention on Tessarion helped turn the Battle of the Honeywine and earned the prince his knighthood. During the confusion at Second Tumbleton, Tessarion fought on after Daeron was lost. She survived the immediate clash only to be found mortally wounded afterward.",
+    "fate": "Died after Second Tumbleton in 130 AC.",
+    "riders": [
+      {
+        "name": "Prince Daeron Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Daeron_Targaryen_(son_of_Viserys_I)",
+        "id": "275",
+        "photo": "/media/characters/275.webp"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "tyraxes",
+    "name": "Tyraxes",
+    "source": "https://awoiaf.westeros.org/index.php/Tyraxes",
+    "image": "/lore/tyraxes.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Tyraxes_by_Rudolf_Hima.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A young dragon smaller than Arrax and Vermax. By the war he could carry passengers on long flights, although he had yet to grow into an experienced fighting mount.",
+    "history": "Joffrey Velaryon carried Rhaena to the Vale on Tyraxes. Later recalled to King’s Landing, dragon and rider were separated during the uprising. Joffrey attempted to reach the Dragonpit on his mother’s dragon instead, while Tyraxes was caught inside the building.",
+    "fate": "Killed during the storming of the Dragonpit.",
+    "riders": [
+      {
+        "name": "Prince Joffrey Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Joffrey_Velaryon",
+        "photo": "/lore/rider-joffrey-velaryon.webp"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "urrax",
+    "name": "Urrax",
+    "source": "https://awoiaf.westeros.org/index.php/Urrax",
+    "image": "/lore/urrax.webp",
+    "credit": null,
+    "era": "Legend",
+    "appearance": "The song preserves an image of a dragon looking at its own reflection. It offers no reliable description of the animal’s colouring, age or dimensions.",
+    "history": "Urrax belongs to the legend of Serwyn of the Mirror Shield. A mirrored surface is central to the tale of their encounter. In A Dance with Dragons, Haldon uses the story to test Tyrion’s knowledge. Its familiarity within Westeros is better established than its date or historical accuracy.",
+    "fate": "Slain in legend; its chronology is uncertain.",
+    "riders": [],
+    "riderNote": "Unknown in the legend."
+  },
+  {
+    "id": "vermax",
+    "name": "Vermax",
+    "source": "https://awoiaf.westeros.org/index.php/Vermax",
+    "image": "/lore/vermax.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Prince_Jacaerys_Velaryon_and_his_dragon_Vermax_by_Jota_Saraiva.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A strong young dragon with little liking for cold weather. Green appears in illustrated and television versions; the written chronicle does not settle his colouring.",
+    "history": "Jacaerys used Vermax for diplomacy before taking him into battle. Their travels carried the prince to the Vale and the north to seek support for his mother. At the Gullet the dragon flew low over a sea battle. Accounts differ on precisely what brought him down, but neither dragon nor rider returned.",
+    "fate": "Lost in the Battle of the Gullet in 130 AC.",
+    "riders": [
+      {
+        "name": "Prince Jacaerys Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Jacaerys_Velaryon",
+        "photo": "/lore/vermax.webp"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "vermithor",
+    "name": "Vermithor",
+    "source": "https://awoiaf.westeros.org/index.php/Vermithor",
+    "image": "/lore/vermithor.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Alysanne_and_Jaehaerys_on_Silverwing_and_Vermithor.jpg",
+    "era": "Dance of the Dragons",
+    "appearance": "A huge bronze dragon with tan wings, known as the Bronze Fury. By the civil war his size placed him among the most formidable surviving dragons.",
+    "history": "Vermithor bore Jaehaerys I through his long reign and later dwelt on Dragonstone without a rider. Hugh Hammer claimed him when Rhaenyra’s supporters sought new mounts. Hugh’s changing allegiance made control of one of the realm’s largest dragons a political question until the fighting at Tumbleton.",
+    "fate": "Died at Second Tumbleton in 130 AC.",
+    "riders": [
+      {
+        "name": "King Jaehaerys I Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Jaehaerys_I_Targaryen",
+        "photo": "/media/characters/526.webp",
+        "id": "526"
+      },
+      {
+        "name": "Hugh Hammer",
+        "url": "https://awoiaf.westeros.org/index.php/Hugh_Hammer",
+        "photo": "/media/characters/1513.webp",
+        "id": "1513"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "vhagar",
+    "name": "Vhagar",
+    "source": "https://awoiaf.westeros.org/index.php/Vhagar",
+    "image": "/lore/vhagar.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Visenya_and_Vhagar_by_Paparinka_Art.jpg",
+    "era": "Conquest and Dance",
+    "appearance": "By the Dance, Vhagar was the largest living dragon in Westeros. Commissioned artwork gives her bronze colouring with green-blue highlights; early book descriptions chiefly emphasise her size.",
+    "history": "Visenya rode Vhagar in the Conquest. The dragon lived long enough to pass through the hands of Baelon and Laena before Aemond claimed her. That span of generations links the founding of the dynasty with its civil war. Vhagar’s final flight ended in a collision with Caraxes above the Gods Eye.",
+    "fate": "Died above the Gods Eye in 130 AC.",
+    "riders": [
+      {
+        "name": "Queen Visenya Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Visenya_Targaryen",
+        "photo": "/media/characters/2071.webp",
+        "id": "2071"
+      },
+      {
+        "name": "Prince Baelon the Brave",
+        "url": "https://awoiaf.westeros.org/index.php/Baelon_Targaryen_(son_of_Jaehaerys_I)",
+        "id": "157",
+        "photo": "/media/characters/157.webp"
+      },
+      {
+        "name": "Lady Laena Velaryon",
+        "url": "https://awoiaf.westeros.org/index.php/Laena_Velaryon",
+        "photo": "/media/characters/610.webp",
+        "id": "610"
+      },
+      {
+        "name": "Prince Aemond Targaryen",
+        "url": "https://awoiaf.westeros.org/index.php/Aemond_Targaryen",
+        "photo": "/media/characters/55.webp",
+        "id": "55"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "viserion",
+    "name": "Viserion",
+    "source": "https://awoiaf.westeros.org/index.php/Viserion",
+    "image": "/lore/viserion.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Viserion_a_hidden_agenda_by_christopherburdett.jpg",
+    "era": "Main novels",
+    "appearance": "Cream-coloured scales, with gold on the horns and other features, give Viserion a much lighter appearance than his brothers.",
+    "history": "Daenerys named him for Viserys. After hatching on Drogo’s pyre he grew up alongside Drogon and Rhaegal. The attempt to contain the two younger dragons in Meereen ended in their escape. The published novels leave Viserion alive; the Night King and the undead mount belong to the television adaptation.",
+    "fate": "Alive and unclaimed in the published novels.",
+    "riders": [],
+    "riderNote": "No rider in the published novels. The Night King rides the reanimated dragon on television."
+  },
+  {
+    "id": "aurion",
+    "name": "Aurion’s dragon",
+    "source": "https://awoiaf.westeros.org/index.php/Aurion",
+    "image": "/lore/aurion.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Dragonlord_Aurion_by_Jota_Saraiva.jpg",
+    "era": "Ancient world",
+    "appearance": "The accounts identify a dragon capable of bearing a Valyrian dragonlord but preserve neither a name nor reliable details of its appearance.",
+    "history": "Aurion survived the Doom because he was away from Valyria. After proclaiming himself emperor, he flew toward the ruined Freehold with an army intending to reclaim it. The expedition vanished. The disappearance is recorded, while what confronted Aurion or his mount remains unknown.",
+    "fate": "Disappeared in the expedition to ruined Valyria.",
+    "riders": [
+      {
+        "name": "Aurion",
+        "url": "https://awoiaf.westeros.org/index.php/Aurion",
+        "photo": "/lore/aurion.webp"
+      }
+    ],
+    "riderNote": ""
+  },
+  {
+    "id": "dragon-that-died-in-the-red-waste",
+    "name": "Dragon of the Red Waste",
+    "source": "https://awoiaf.westeros.org/index.php/Dragon_that_died_in_the_Red_Waste",
+    "image": "/lore/dragon-that-died-in-the-red-waste.webp",
+    "credit": null,
+    "era": "Main novels",
+    "appearance": "Only enormous bones remain. Rakharo reports jaws wide enough for him to pass between them on horseback. Neither scale colour nor the appearance of the living animal is known.",
+    "history": "Daenerys sent scouts from Vaes Tolorro to search the surrounding desert. Rakharo’s report brought back evidence of an older dragon in the region, but no name, rider or connection to a particular dynasty. The skeleton gives the reader a sense of scale alongside Daenerys’s still-small dragons.",
+    "fate": "Found long dead south of Vaes Tolorro.",
+    "riders": [],
+    "riderNote": "Unknown; only the skeleton was found."
+  },
+  {
+    "id": "last-dragon",
+    "name": "The last dragon",
+    "source": "https://awoiaf.westeros.org/index.php/Last_dragon",
+    "image": "/lore/last-dragon.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:The_Last_Dragon_by_tragedy-peanut-gallery.jpg",
+    "era": "After the Dance",
+    "appearance": "A small green she-dragon with stunted growth and withered wings. Her condition was a striking contrast to the huge skulls kept by the royal family.",
+    "history": "The last known Targaryen dragon of Aegon III’s time lived in King’s Landing. She laid eggs, but they did not restore the dynasty’s dragons. Her death became part of the memory behind the king’s epithet Dragonbane. Living dragons returned much later with the hatching of Daenerys’s three eggs.",
+    "fate": "Died in 153 AC; her personal name is unknown.",
+    "riders": [],
+    "riderNote": ""
+  }
+]

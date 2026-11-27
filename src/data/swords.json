@@ -1,0 +1,388 @@
+[
+  {
+    "id": "ice",
+    "name": "Ice",
+    "source": "https://awoiaf.westeros.org/index.php/Ice",
+    "image": "/lore/ice.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Ice_Sarah_Biddle_II.png",
+    "house": "House Stark",
+    "material": "Valyrian steel greatsword",
+    "bearers": [
+      "Eddard Stark",
+      "Ilyn Payne"
+    ],
+    "last": "Ser Ilyn Payne",
+    "fate": "Reforged into Oathkeeper and Widow’s Wail.",
+    "history": "The Starks used the greatsword when passing judgment. Bran sees his father carry that responsibility in person at the opening of the novels. After Ned’s arrest, the crown takes the blade, and Ilyn Payne uses it at the Great Sept of Baelor. Tywin later commissions two smaller swords from its steel, dividing a northern heirloom between people with very different loyalties.",
+    "affiliations": [
+      {
+        "name": "House Stark",
+        "id": 362
+      }
+    ]
+  },
+  {
+    "id": "longclaw",
+    "name": "Longclaw",
+    "source": "https://awoiaf.westeros.org/index.php/Longclaw",
+    "image": "/lore/longclaw.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Longclaw,_Sword_of_Jon_Snow.jpg",
+    "house": "House Mormont",
+    "material": "Valyrian steel bastard sword",
+    "bearers": [
+      "Jeor Mormont",
+      "Jorah Mormont",
+      "Jeor Mormont",
+      "Jon Snow"
+    ],
+    "last": "Jon Snow",
+    "fate": "Given to Jon at Castle Black.",
+    "history": "Jorah leaves Longclaw behind when he flees Bear Island. The sword returns to his father, Jeor, who serves at the Wall. After Jon helps save the Lord Commander from a wight, Jeor presents him with the blade. A white wolf replaces the bear on its pommel, preserving a trace of both families in the same object.",
+    "affiliations": [
+      {
+        "name": "House Mormont",
+        "id": 271
+      }
+    ]
+  },
+  {
+    "id": "needle",
+    "name": "Needle",
+    "source": "https://awoiaf.westeros.org/index.php/Needle",
+    "image": "/lore/needle.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Needle,_Sword_of_Arya_Stark.jpg",
+    "house": "House Stark",
+    "material": "Castle-forged steel smallsword",
+    "bearers": [
+      "Arya Stark",
+      "Polliver",
+      "Arya Stark"
+    ],
+    "last": "Arya Stark",
+    "fate": "Hidden by Arya in Braavos in the novels.",
+    "history": "Jon commissions the narrow blade from Winterfell’s smith, Mikken, as a farewell gift for Arya. Its name is their private joke about the sewing expected of her. Polliver takes it during her journey through the riverlands. Recovering Needle matters again in Braavos, where keeping even one possession can mean holding on to an old identity.",
+    "affiliations": [
+      {
+        "name": "House Stark",
+        "id": 362
+      }
+    ]
+  },
+  {
+    "id": "oathkeeper",
+    "name": "Oathkeeper",
+    "source": "https://awoiaf.westeros.org/index.php/Oathkeeper",
+    "image": "/lore/oathkeeper.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:VS_Oathkeeper.jpg",
+    "house": "House Stark / House Lannister",
+    "material": "Valyrian steel longsword",
+    "bearers": [
+      "Jaime Lannister",
+      "Brienne of Tarth"
+    ],
+    "last": "Brienne of Tarth",
+    "fate": "Entrusted to Brienne for her search for Sansa.",
+    "history": "Tywin obtains the steel from Ice and gives one of the resulting blades to Jaime. Jaime in turn sends Brienne to find Sansa Stark and asks her to carry it. Its name recalls an oath made to Catelyn: steel taken from Ned’s household now travels with someone trying to protect his daughter.",
+    "affiliations": [
+      {
+        "name": "House Stark",
+        "id": 362
+      },
+      {
+        "name": "House Lannister",
+        "id": 229
+      }
+    ]
+  },
+  {
+    "id": "widow-s-wail",
+    "name": "Widow's Wail",
+    "source": "https://awoiaf.westeros.org/index.php/Widow%27s_Wail",
+    "image": "/lore/widow-s-wail.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Joshua_CairosJoff_Widows_Wail.jpg",
+    "house": "House Lannister / royal House Baratheon",
+    "material": "Valyrian steel longsword",
+    "bearers": [
+      "Joffrey Baratheon",
+      "Tommen Baratheon (inherits)"
+    ],
+    "last": "Joffrey Baratheon is shown using it; Tommen inherits it.",
+    "fate": "Book heir: Tommen. Television bearer: Jaime Lannister.",
+    "history": "The smaller companion to Oathkeeper is a royal wedding gift. Joffrey chooses its name from suggestions at court and immediately tries it on the valuable book Tyrion has given him. Red and dark ripples remain visible in the metal despite the smith’s attempt to give it a uniform Lannister crimson.",
+    "affiliations": [
+      {
+        "name": "House Lannister",
+        "id": 229
+      },
+      {
+        "name": "royal House Baratheon",
+        "id": 16
+      }
+    ]
+  },
+  {
+    "id": "heartsbane",
+    "name": "Heartsbane",
+    "source": "https://awoiaf.westeros.org/index.php/Heartsbane",
+    "image": "/lore/heartsbane.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Heartsbane_AntonioMa%C3%ADnez.jpg",
+    "house": "House Tarly",
+    "material": "Valyrian steel greatsword",
+    "bearers": [
+      "Generations of Tarly lords",
+      "Randyll Tarly"
+    ],
+    "last": "Lord Randyll Tarly in the novels",
+    "fate": "Still associated with Randyll in the published books.",
+    "history": "Heartsbane is part of what Samwell loses when his father forces him to give up his inheritance and join the Watch. Randyll’s prestige as a commander gives the old family sword a public meaning as well. The television story diverges: Sam takes it from Horn Hill and lends it to Jorah Mormont for the defence of Winterfell.",
+    "affiliations": [
+      {
+        "name": "House Tarly",
+        "id": 379
+      }
+    ]
+  },
+  {
+    "id": "dawn",
+    "name": "Dawn",
+    "source": "https://awoiaf.westeros.org/index.php/Dawn",
+    "image": "/lore/dawn.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Ser_Arthur_Dayne_by_henning.jpg",
+    "house": "House Dayne",
+    "material": "Pale greatsword forged from a fallen star",
+    "bearers": [
+      "Dayne knights chosen as Sword of the Morning",
+      "Arthur Dayne"
+    ],
+    "last": "Ser Arthur Dayne",
+    "fate": "Returned to Starfall by Eddard Stark.",
+    "history": "Dawn passes to a worthy Dayne knight who earns the title Sword of the Morning. Becoming head of the family does not automatically confer the right to carry it. After the confrontation at the Tower of Joy, Ned takes the white blade back to its ancestral seat, leaving its next bearer an open question.",
+    "affiliations": [
+      {
+        "name": "House Dayne",
+        "id": 99
+      }
+    ]
+  },
+  {
+    "id": "blackfyre",
+    "name": "Blackfyre",
+    "source": "https://awoiaf.westeros.org/index.php/Blackfyre",
+    "image": "/lore/blackfyre.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Blackfyre_by_Velvet_Engine.png",
+    "house": "House Targaryen / House Blackfyre",
+    "material": "Valyrian steel hand-and-a-half sword",
+    "bearers": [
+      "Aegon the Conqueror",
+      "later Targaryen kings",
+      "Daemon Blackfyre",
+      "Bittersteel"
+    ],
+    "last": "Aegor Rivers, called Bittersteel, is the last confirmed bearer.",
+    "fate": "Location after Bittersteel is unknown.",
+    "history": "Aegon’s sword became a visible sign of royal authority. Centuries later, Aegon IV gave it to his son Daemon, who took Blackfyre as his name. Supporters read the gift as a political statement. After Daemon fell in rebellion, Bittersteel carried the sword into exile; its later whereabouts cannot be reconstructed with certainty.",
+    "affiliations": [
+      {
+        "name": "House Targaryen",
+        "id": 378
+      },
+      {
+        "name": "House Blackfyre",
+        "id": 23
+      }
+    ]
+  },
+  {
+    "id": "dark-sister",
+    "name": "Dark Sister",
+    "source": "https://awoiaf.westeros.org/index.php/Dark_Sister",
+    "image": "/lore/dark-sister.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Dark_Sister_by_Velvet_Engine.png",
+    "house": "House Targaryen",
+    "material": "Slender Valyrian steel longsword",
+    "bearers": [
+      "Visenya Targaryen",
+      "Baelon Targaryen",
+      "Daemon Targaryen",
+      "Aemon the Dragonknight",
+      "Brynden Rivers"
+    ],
+    "last": "Brynden Rivers, called Bloodraven",
+    "fate": "Taken to the Wall; subsequent custody is uncertain.",
+    "history": "Visenya bore the blade during the Conquest. It later passed to several royal warriors. Daemon carried it into his final confrontation with Aemond above the Gods Eye. The blade was recovered and eventually reached Bloodraven, whose departure for the Night’s Watch took this Targaryen heirloom far from court.",
+    "affiliations": [
+      {
+        "name": "House Targaryen",
+        "id": 378
+      }
+    ]
+  },
+  {
+    "id": "lady-forlorn",
+    "name": "Lady Forlorn",
+    "source": "https://awoiaf.westeros.org/index.php/Lady_Forlorn",
+    "image": "/lore/lady-forlorn.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:JB_Casacop_Lady_Forlorn.jpg",
+    "house": "House Corbray",
+    "material": "Valyrian steel longsword",
+    "bearers": [
+      "Gwayne Corbray",
+      "Lord Corbray",
+      "Lyn Corbray"
+    ],
+    "last": "Ser Lyn Corbray",
+    "fate": "Carried by Lyn in the Vale.",
+    "history": "A ruby decorates the hilt of the Corbray blade. Gwayne used it in a celebrated duel against Daemon Blackfyre. Much later, Lyn took up his wounded father’s sword at the Trident and fought Prince Lewyn Martell. His father left the heirloom to Lyn although Lyn’s elder brother inherited the lordship.",
+    "affiliations": [
+      {
+        "name": "House Corbray",
+        "id": 81
+      }
+    ]
+  },
+  {
+    "id": "nightfall",
+    "name": "Nightfall",
+    "source": "https://awoiaf.westeros.org/index.php/Nightfall",
+    "image": "/lore/nightfall.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Nightfall.jpg",
+    "house": "House Greyjoy / House Harlaw",
+    "material": "Valyrian steel longsword",
+    "bearers": [
+      "An unnamed corsair",
+      "Dalton Greyjoy",
+      "Harras Harlaw"
+    ],
+    "last": "Ser Harras Harlaw",
+    "fate": "In Harlaw hands in the published novels.",
+    "history": "Dalton Greyjoy gained the sword from a dead corsair. A moonstone in the pommel distinguishes it from other ironborn blades. The surviving account does not explain how it moved from Dalton to the Harlaws. Harras, the knight of Grey Garden, carries it during the ironborn campaign against the Shield Islands.",
+    "affiliations": [
+      {
+        "name": "House Greyjoy",
+        "id": 169
+      },
+      {
+        "name": "House Harlaw",
+        "id": 178
+      }
+    ]
+  },
+  {
+    "id": "red-rain",
+    "name": "Red Rain",
+    "source": "https://awoiaf.westeros.org/index.php/Red_Rain",
+    "image": "/lore/red-rain.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:TommyArnold_Red_Rain.png",
+    "house": "House Drumm",
+    "material": "Valyrian steel sword",
+    "bearers": [
+      "An unnamed knight",
+      "Hilmar Drumm",
+      "Dunstan Drumm"
+    ],
+    "last": "Lord Dunstan Drumm",
+    "fate": "Displayed by Dunstan at the kingsmoot.",
+    "history": "The story told on the Iron Islands says Hilmar won the blade from an armoured knight while carrying only a cudgel. Dunstan later draws the sword when putting forward his claim at the kingsmoot. The original knight’s identity remains uncertain, even though the sword itself is a prized Drumm possession.",
+    "affiliations": [
+      {
+        "name": "House Drumm",
+        "id": 106
+      }
+    ]
+  },
+  {
+    "id": "brightroar",
+    "name": "Brightroar",
+    "source": "https://awoiaf.westeros.org/index.php/Brightroar",
+    "image": "/lore/brightroar.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Brightroar.png",
+    "house": "House Lannister",
+    "material": "Valyrian steel greatsword",
+    "bearers": [
+      "Kings of the Rock",
+      "Tommen II Lannister"
+    ],
+    "last": "King Tommen II Lannister",
+    "fate": "Lost on an expedition to ruined Valyria.",
+    "history": "The Lannisters acquired Brightroar before the Doom. Tommen II later sailed to Valyria in search of its surviving wealth and took the sword with him. Neither king nor fleet returned. Generations later Gerion Lannister attempted to recover it and vanished as well, leaving a conspicuous gap in the wealth of Casterly Rock.",
+    "affiliations": [
+      {
+        "name": "House Lannister",
+        "id": 229
+      }
+    ]
+  },
+  {
+    "id": "orphan-maker",
+    "name": "Orphan-Maker",
+    "source": "https://awoiaf.westeros.org/index.php/Orphan-Maker",
+    "image": "/lore/orphan-maker.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Orphan-Maker_by_Mervynhaspeaked.png",
+    "house": "House Roxton / House Peake",
+    "material": "Black Valyrian steel longsword",
+    "bearers": [
+      "Jon Roxton",
+      "Unwin Peake"
+    ],
+    "last": "Lord Unwin Peake",
+    "fate": "Its later whereabouts are unknown.",
+    "history": "Jon Roxton carried the blade in the Dance of the Dragons. During the Second Battle of Tumbleton he killed Hugh Hammer and was himself killed shortly afterward. Orphan-Maker resurfaced in the hands of Unwin Peake, who displayed it while serving as Hand during the regency of Aegon III.",
+    "affiliations": [
+      {
+        "name": "House Roxton",
+        "id": 327
+      },
+      {
+        "name": "House Peake",
+        "id": 296
+      }
+    ]
+  },
+  {
+    "id": "vigilance",
+    "name": "Vigilance",
+    "source": "https://awoiaf.westeros.org/index.php/Vigilance",
+    "image": "/lore/vigilance.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Vigilance_by_Mervynhaspeaked.jpg",
+    "house": "House Hightower",
+    "material": "Valyrian steel longsword",
+    "bearers": [
+      "Ormund Hightower"
+    ],
+    "last": "Lord Ormund Hightower",
+    "fate": "Untraced after the First Battle of Tumbleton.",
+    "history": "At the Honeywine, Prince Daeron and his dragon Tessarion helped save the Hightower army. Ormund used Vigilance to knight his young squire after the battle. The blade therefore marks the moment Daeron became known as the Daring. The record loses sight of it after Ormund’s death at Tumbleton.",
+    "affiliations": [
+      {
+        "name": "House Hightower",
+        "id": 195
+      }
+    ]
+  },
+  {
+    "id": "lightbringer",
+    "name": "Lightbringer",
+    "source": "https://awoiaf.westeros.org/index.php/Lightbringer",
+    "image": "/lore/lightbringer.webp",
+    "credit": "https://awoiaf.westeros.org/index.php/File:Hyrkoon.jpg",
+    "house": "Azor Ahai legend / House Baratheon of Dragonstone",
+    "material": "Legendary burning sword and its claimed counterpart",
+    "bearers": [
+      "Azor Ahai in legend",
+      "Stannis Baratheon bears a sword of the same name"
+    ],
+    "last": "Stannis Baratheon bears the modern claimant.",
+    "fate": "The identity of the prophesied sword is unresolved.",
+    "history": "In the old tale, Azor Ahai’s forging of Lightbringer costs Nissa Nissa her life. Melisandre interprets the legend as a prophecy and presents Stannis as its fulfilment. His sword shines dramatically, yet its lack of heat troubles Maester Aemon. The distinction between the legendary blade and the object carried by Stannis matters to the story.",
+    "affiliations": [
+      {
+        "name": "Azor Ahai legend",
+        "id": null
+      },
+      {
+        "name": "House Baratheon of Dragonstone",
+        "id": 15
+      }
+    ]
+  }
+]

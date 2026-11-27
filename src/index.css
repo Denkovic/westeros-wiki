@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Design tokens: a cold northern palette with wine and brass as the only warm notes. */
+@theme {
+  --color-frost: #e8ecee;
+  --color-paper: #171719;
+  --color-line: #444347;
+  --color-iron: #242428;
+  --color-ash: #bcb7af;
+  --color-wine: #e899a4;
+  --color-brass: #8a6a1f;
+  --color-brass-light: #d2b261;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #09090a;
+    color-scheme: dark;
+    color: var(--color-frost);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0.01em; line-height: 1.2; }
+  :focus-visible { outline: 3px solid var(--color-brass); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+
+.house-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .6rem; }
+.house-banner { background: linear-gradient(150deg,#242221,#121214); border: 1px solid #474139; border-radius: 4px; display: flex; flex-direction: column; align-items:center; justify-content:center; gap:.15rem; padding:.65rem .2rem; text-align:center; }
+.house-banner:hover { border-color:var(--color-brass-light); background:#29251f; }
+.house-arms { height:clamp(3rem,8vh,5.5rem); width:100%; margin-bottom:.3rem; }
+@media(min-width:650px) {
+  .house-banner { display:grid; grid-template-columns:4.25rem 1fr; grid-template-rows:auto auto; column-gap:1rem; text-align:left; padding:1rem; }
+  .house-arms { grid-row:span 2; margin:0; }
+  .house-banner strong { align-self:end; font-size:1.22rem; }
+  .house-banner span { align-self:start; }
+}
+.portrait-heading { margin-top:1rem; display:flex; flex-direction:column; align-items:center; text-align:center; gap:1rem; }
+.character-portrait { display:block; width:min(100%, 40rem); height:clamp(19rem,60svh,36rem); margin:auto; object-fit:contain; object-position:center; }
+.portrait-heading > div:first-child { width:100%; }
+.portrait-heading svg.character-portrait { height:12rem; }
+.reading p + p { margin-top:.9rem; }
+.reading { max-width:72ch; line-height:1.8; }
+.tree-scroll { max-width:100%; overflow:auto; max-height:65vh; padding:.6rem; border:1px solid var(--color-line); background:var(--color-paper); }
+.tree-scroll table { border-collapse:collapse; width:max-content; color:#ac987a; }
+.tree-scroll td { padding:0; text-align:center; font-size:.85rem; }
+.tree-person { display:block; padding:.3rem .55rem; min-width:4.5rem; max-width:10rem; color:var(--color-frost); }
+.tree-space { display:block; min-width:.65rem; height:.65rem; }
+.tree-match { background:#70552e; color:white; }
+.atlas-map { height:clamp(23rem,65svh,44rem); width:100%; isolation:isolate; background:#101216; border:1px solid var(--color-line); border-radius:.3rem; }
+.atlas-map:focus-visible { outline:2px solid var(--color-brass-light); }
+.lore-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr)); gap:1rem; }
+.lore-card { display:block; background:#171719; border:1px solid var(--color-line); border-radius:.4rem; overflow:hidden; }
+.lore-card:hover { border-color:var(--color-brass-light); }
+.lore-card img { width:100%; height:12.5rem; object-fit:contain; background:#101012; }
+.lore-profile { display:grid; align-items:center; gap:2rem; margin:1.5rem 0 2.5rem; }
+@media(min-width:720px) { .lore-profile { grid-template-columns:1.1fr 1fr; } }
+.lore-plate { width:100%; height:clamp(17rem,45vh,28rem); background:#141416; object-fit:contain; border:1px solid var(--color-line); border-radius:.4rem; }
+.lore-profile dt { color:var(--color-ash); font-size:.85rem; }
+.lore-profile dd { margin-top:.1rem; }
+.lore-people { display:flex; flex-wrap:wrap; gap:.75rem; }
+.lore-people li { display:flex; align-items:center; gap:.6rem; padding:.45rem .8rem; border:1px solid var(--color-line); border-radius:.3rem; background:var(--color-paper); }
+.lore-people img { width:3rem; height:4rem; object-fit:contain; }
+.lore-people a { text-decoration:underline; }
